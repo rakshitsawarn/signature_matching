@@ -1,0 +1,6 @@
+numpy
+opencv-python
+pandas
+openpyxl
+scikit-image
+scikit-learn
